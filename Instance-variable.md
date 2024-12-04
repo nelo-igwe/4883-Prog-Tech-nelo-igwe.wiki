@@ -1,0 +1,1 @@
+An instance variable is a variable defined in a class for which each object of the class maintains its own separate copy.
