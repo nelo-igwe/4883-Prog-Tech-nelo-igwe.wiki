@@ -1,0 +1,1 @@
+A method is a function defined within a class that specifies the behavior of its objects.
