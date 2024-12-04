@@ -1,0 +1,1 @@
+Used to assign values from one object to another, often requiring custom implementation for deep copies.
