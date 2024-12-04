@@ -1,0 +1,1 @@
+Static denotes members of a class that belong to the class itself rather than any specific object instance.
