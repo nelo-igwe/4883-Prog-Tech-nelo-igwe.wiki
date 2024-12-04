@@ -1,0 +1,1 @@
+Variables that store data within a class or object.
