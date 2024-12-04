@@ -1,0 +1,1 @@
+The parent class from which other classes (derived classes) inherit properties and methods.
