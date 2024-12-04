@@ -1,0 +1,1 @@
+Refers to how a particular function, operator, or concept is applied in a program or coding context.
