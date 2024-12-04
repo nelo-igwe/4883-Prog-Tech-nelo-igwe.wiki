@@ -1,0 +1,1 @@
+A copy of an object where references to the original object's members are copied, not the objects themselves.
