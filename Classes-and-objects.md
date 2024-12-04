@@ -1,0 +1,1 @@
+Classes are blueprints for creating objects, which are instances of classes encapsulating data and behavior.
