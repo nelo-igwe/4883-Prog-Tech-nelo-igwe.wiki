@@ -46,7 +46,7 @@ Welcome to the 4883-Prog-Tech-nelo-igwe OOP definitions wiki
 - [File I/O ](File-I/O)
 - [Friends](Friends)
 - [Generics and Templates](Generics-and-templates)
-- [Instance variable](Instance variable)
+- [Instance variable](Instance-variable)
 - [Member variable](Member-variable)
 - [Method](Method)
 - [Multiple Inheritance](Multiple-Inheritance)
