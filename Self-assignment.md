@@ -1,0 +1,1 @@
+A situation where an object is assigned to itself, which can cause issues if not properly handled in the assignment operator.
