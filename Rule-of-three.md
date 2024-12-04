@@ -1,0 +1,1 @@
+In C++, if a class defines a destructor, copy constructor, or copy assignment operator, it should probably define all three to manage resources properly.
