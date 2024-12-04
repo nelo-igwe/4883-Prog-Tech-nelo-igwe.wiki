@@ -1,0 +1,1 @@
+Instances of a class, representing individual entities with specific attributes and methods.
