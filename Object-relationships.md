@@ -1,0 +1,1 @@
+Object relationships define how objects of different classes interact with each other, such as association, aggregation, or composition.
