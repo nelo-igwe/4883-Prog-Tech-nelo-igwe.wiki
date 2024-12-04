@@ -1,0 +1,1 @@
+Protected is an access modifier that allows members to be accessed within the same class and by derived classes.
