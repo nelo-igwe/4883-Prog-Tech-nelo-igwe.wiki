@@ -1,0 +1,1 @@
+Unified Modeling Language, a visual representation used to model the structure and behavior of software systems.
