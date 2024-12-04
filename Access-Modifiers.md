@@ -1,0 +1,1 @@
+In object-oriented programming (OOP), access modifiers are keywords that define the scope and visibility of classes, methods, and variables, controlling how they can be accessed or modified within the program.
