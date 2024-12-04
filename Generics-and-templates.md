@@ -1,0 +1,1 @@
+Generics (Java) and templates (C++) allow creating classes or methods with placeholders for data types, enabling type safety and reusability.
