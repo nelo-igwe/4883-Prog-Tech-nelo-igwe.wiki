@@ -1,0 +1,1 @@
+A multiple inheritance issue where two classes inherit from the same base class, leading to ambiguity in inheritance.
