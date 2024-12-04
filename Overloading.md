@@ -1,0 +1,1 @@
+Overloading allows multiple methods in the same class to share the same name but differ in parameters.
