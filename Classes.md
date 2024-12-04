@@ -1,0 +1,1 @@
+Blueprints for creating objects in OOP, defining their attributes and behaviors through methods and variables.
