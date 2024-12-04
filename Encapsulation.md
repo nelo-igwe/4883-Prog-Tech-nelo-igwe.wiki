@@ -1,0 +1,1 @@
+Encapsulation is the bundling of data and methods operating on the data within a class while restricting direct access to some components.
