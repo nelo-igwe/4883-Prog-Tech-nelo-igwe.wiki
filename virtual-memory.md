@@ -1,0 +1,1 @@
+Virtual memory is a memory management technique where the operating system creates an abstraction of the physical memory (RAM).
