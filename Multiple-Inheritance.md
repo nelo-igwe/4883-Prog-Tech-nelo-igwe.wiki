@@ -1,0 +1,1 @@
+Multiple inheritance allows a class to inherit characteristics and behavior from more than one parent class.
