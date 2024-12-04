@@ -1,0 +1,1 @@
+A type of inheritance where multiple derived classes inherit from a single base class.
