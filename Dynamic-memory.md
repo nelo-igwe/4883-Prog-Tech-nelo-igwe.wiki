@@ -1,0 +1,1 @@
+Memory that is allocated at runtime using pointers
