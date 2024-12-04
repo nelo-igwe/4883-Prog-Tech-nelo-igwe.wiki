@@ -1,0 +1,1 @@
+A member variable is any variable declared in a class and can be either instance-specific or static.
