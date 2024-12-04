@@ -1,0 +1,1 @@
+Hiding implementation details while exposing only essential functionalities to reduce complexity
