@@ -1,0 +1,1 @@
+Exception handling provides mechanisms to detect, handle, and recover from runtime errors, ensuring program stability.
