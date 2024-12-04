@@ -1,0 +1,1 @@
+Data structures where a stack follows Last In, First Out (LIFO) order, and a queue follows First In, First Out (FIFO) order.
