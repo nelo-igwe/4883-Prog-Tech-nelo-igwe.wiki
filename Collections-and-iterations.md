@@ -1,0 +1,1 @@
+Collections are objects that group multiple elements, while iterators are used to traverse or iterate through these collections.
