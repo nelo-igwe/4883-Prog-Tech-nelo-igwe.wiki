@@ -1,0 +1,1 @@
+Multithreading is the ability of a program to execute multiple threads simultaneously, enabling concurrent execution.
