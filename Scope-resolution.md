@@ -1,0 +1,1 @@
+The :: operator in C++ used to specify the context of a name (e.g., class or namespace).
