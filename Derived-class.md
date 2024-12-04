@@ -1,0 +1,1 @@
+A class that inherits properties and behaviors from another class (the base class).
