@@ -1,0 +1,1 @@
+An access time that increases logarithmically with the size of the dataset, common in binary search algorithms (O(log n)).
