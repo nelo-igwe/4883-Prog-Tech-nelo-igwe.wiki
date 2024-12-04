@@ -1,0 +1,1 @@
+SOLID principles are a set of design guidelines in OOP to create scalable, maintainable, and flexible systems.
