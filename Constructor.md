@@ -1,0 +1,1 @@
+A special function in a class that is automatically called when an object of that class is created, used to initialize the object.
