@@ -1,0 +1,1 @@
+Ability for different classes to be treated as instances of the same class through a common interface, often via method overriding.
