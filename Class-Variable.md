@@ -1,0 +1,1 @@
+Variables shared among all instances of a class, defined with the static keyword in many languages.
