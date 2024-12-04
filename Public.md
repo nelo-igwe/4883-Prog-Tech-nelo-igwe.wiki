@@ -1,0 +1,1 @@
+Public is an access modifier that allows a member of a class to be accessible from anywhere.
