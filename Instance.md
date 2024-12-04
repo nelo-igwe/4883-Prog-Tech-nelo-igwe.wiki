@@ -1,0 +1,1 @@
+A specific realization of a class, created using the class blueprint.
