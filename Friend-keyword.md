@@ -1,0 +1,1 @@
+In C++, it allows a non-member function or another class to access the private members of a class.
