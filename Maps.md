@@ -1,0 +1,1 @@
+Data structures that store key-value pairs, allowing for efficient lookups based on keys.
