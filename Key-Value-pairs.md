@@ -1,0 +1,1 @@
+A data structure where each key is associated with a specific value, often used in dictionaries or hash maps.
