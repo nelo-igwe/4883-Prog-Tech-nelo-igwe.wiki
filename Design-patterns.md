@@ -1,0 +1,1 @@
+Reusable solutions to common software design problems, providing best practices for organizing code.
