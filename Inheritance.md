@@ -1,0 +1,1 @@
+Mechanism where a class derives properties and behaviors from a parent class.
