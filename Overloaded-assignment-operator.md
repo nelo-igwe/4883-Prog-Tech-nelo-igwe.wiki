@@ -1,0 +1,1 @@
+A custom definition of the assignment operator (=) to handle deep copying of resources in a class.
