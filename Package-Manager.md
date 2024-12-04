@@ -1,0 +1,1 @@
+A tool that automates the process of installing, updating, and managing software packages (e.g., libraries).
