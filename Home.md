@@ -60,7 +60,7 @@ Welcome to the 4883-Prog-Tech-nelo-igwe OOP definitions wiki
 - [SOLID Principles](SOLID-Principles)
 - [Static](Static)
 - [Hierarchical inheritance](Hierarchical-inheritance)
-- []()
+
 
 
 
