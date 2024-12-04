@@ -1,0 +1,1 @@
+Friends are functions or classes allowed to access private and protected members of another class.
