@@ -1,0 +1,1 @@
+A form of inheritance that solves problems in multiple inheritance by ensuring only one instance of a base class is inherited.
