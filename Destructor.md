@@ -1,0 +1,1 @@
+A special function in a class that is automatically called when an object is destroyed, used for cleanup.
