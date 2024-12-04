@@ -1,0 +1,1 @@
+Private is an access modifier that restricts access to members of a class only to the class itself.
