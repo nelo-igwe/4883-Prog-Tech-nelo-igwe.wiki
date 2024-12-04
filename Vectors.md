@@ -1,0 +1,1 @@
+Dynamic arrays that can resize automatically and store elements contiguously in memory.
