@@ -1,0 +1,1 @@
+A type of volatile memory that allows data to be read or written in any order, providing fast access to any memory location.
