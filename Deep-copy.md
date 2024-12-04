@@ -1,0 +1,1 @@
+A full copy of an object, including copies of all objects referenced by the original.
